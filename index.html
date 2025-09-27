@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Quiz App with Progress Tracking</title>
+  <style>
+    body { font-family: Arial; max-width: 600px; margin: auto; padding: 20px; }
+    .option { display: block; margin: 10px 0; cursor: pointer; }
+    #leaderboard { margin-top: 30px; }
+  </style>
+</head>
+<body>
+
+  <h2>Quiz App</h2>
+
+  <div id="quizContainer">
+    <div id="question"></div>
+    <div id="options"></div>
+    <button id="nextBtn">Next</button>
+  </div>
+
+  <div id="result" style="display:none;"></div>
+
+  <button id="resetBtn">Reset Quiz</button>
+
+  <div id="leaderboard">
+    <h3>Leaderboard</h3>
+    <ul id="scoreList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
